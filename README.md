@@ -1,7 +1,3 @@
-Here’s a refined and enhanced version of your README title and content:
-
----
-
 # Optimized VRP Solution for Ambulance Dispatch in Critical Scenarios
 
 ## Overview
